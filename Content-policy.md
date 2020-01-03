@@ -4,14 +4,14 @@ The website aims to objectively document the protests against the CAA through fi
 
 ## Checklist
 
-- [ ] The main subject of the submission is related to the protest against the CAA 
-- [ ] The submission links to the source of the content and not a copy or mirror
+- [ ] The main subject of the submission is related to the **protests against the CAA** 
+- [ ] The submission **links to the source** of the content and not a copy or mirror
 - [ ] Is in one of these formats, in descending order of preference:
   - Video: Unedited, has original audio and without cuts
   - Photograph: Unedited, has no evidence of being post processed or cropped
   - Text posts: First person eyewitness accounts published by the witness themselves
   - Articles: Must objectively describe events surrounding a protest
-- [ ] Passes the minimum [[criteria for verifiability]]
+- [ ] Passes the **minimum [[criteria for verifiability]]**
 
 ## FAQ
 
