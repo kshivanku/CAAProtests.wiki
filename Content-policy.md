@@ -10,7 +10,7 @@ The website aims to objectively document the protests against the CAA through fi
   - Video: Unedited, has original audio and without cuts
   - Photograph: Unedited, has no evidence of being post processed or cropped
   - Text posts: First person eyewitness accounts published by the witness themselves
-  - Articles: Must objectively describe events surrounding a protest
+  - Media Articles: Must objectively describe events surrounding a protest, or adds useful context that is relevant for existing submissions.
 - [ ] Passes the **minimum [[criteria for verifiability]]**
 
 ## FAQ
@@ -22,3 +22,9 @@ As the CAA was passed by a majority in the parliament of India, the arguments in
 - Will you show videos of protestors becoming violent and attacking the police?
 
 Yes, the aim is to document all sides of the protests against the act. There are police reports of certain protests becoming violent, and any documentary evidence of it becomes important to understand the the reasons for the violence, extent of damage and how it was controlled by the government.
+
+- Can I submit a video about a protest already covered?
+
+Yes, more videos of a particular event helps to strengthen the authenticity of the event.
+
+- 
