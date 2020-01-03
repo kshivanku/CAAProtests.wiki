@@ -4,4 +4,4 @@ Every link that we put on the website is fact-checked by a human. This page desc
 
 2. Is the video/photo in the Tweet (or link) authentic and does it accurately represent the said event? This is much more challenging since any footage can be easily morphed or wrongly attributed to an event, making it difficult to establish the validity. In most cases, however, we have multiple videos and photos of the same event from different sources, each corroborating the other. In cases where we can't establish validity, we err on side of not putting it up at all.
 
-This is just the beginning. As we add more content to the site and come across more edge cases, we'll come back here and improve our guidelines.
+This is just the beginning. As we add more content to the site and come across more cases, we'll come back here and improve our guidelines.
